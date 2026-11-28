@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1795852628,
-  "count": 45,
+  "synced_at": 1795896808,
+  "count": 44,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -298,37 +298,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/c3288f6b74b5c488023d4e1f3963d1ce/c6b1e9c4b982b70b5005dd9a2ef5e3ed.png"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-3215"
-    },
-    {
-      "id": "CAIL-A-50179",
-      "name": "Ginger Rogers",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Brown",
-      "location": "Cat Catio",
-      "attributes": [
-        "Good with Cats",
-        "Good with Kids",
-        "Lap Cat",
-        "Likes to Play"
-      ],
-      "cover_photo_id": 47814644,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/104965992be4c9a6f39997f758356a21/2b9bb00fdfd7e4821a65a1bd73f58446.jpg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/104965992be4c9a6f39997f758356a21/2b9bb00fdfd7e4821a65a1bd73f58446.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b2ceafb710fe51d76439757877c5ded2/0eac926691302fd50f4a8b2dc551abee.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/10ba5acbaf6c102367d766380dadf114/7b0928ad98ca39249861f1c3604902cd.png",
-        "https://new-s3.shelterluv.com/profile-pictures/3c02e38a7b49fb65f9f2e543b7c4ffd1/4a6dfc4c213baf89c227baea6c56f0f7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3411151caaa2d89c1c54802f397e2182/0e27278b495a9927622135232b48a73e.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d472f50de44714489836547b1bfb10fc/10e3b2ebce7b0310a781956f40cdec18.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8ab215cfdb4d14bdbada75d41d677d96/42111967d142958a337c9ec17f2b9cb7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/60b159899edb42a5d499be107f5b7772/3148bc9587c26b62928f4e4a53631bb8.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a333c204c53a00bdc927403cd1054fd1/ddf847441c59d6158ac1eca7bc4dae1e.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50179"
     },
     {
       "id": "CAIL-A-50382",
