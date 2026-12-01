@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796027702,
+  "synced_at": 1796091805,
   "count": 44,
   "pets": [
     {
@@ -612,6 +612,24 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50349"
     },
     {
+      "id": "CAIL-A-50422",
+      "name": "Olivia",
+      "species": "Cat",
+      "sex": "Female",
+      "age_group": "Adult Cat",
+      "shelter_breed": "Domestic Medium Hair",
+      "shelter_secondary_breed": null,
+      "color": "White",
+      "location": "Cat Catio",
+      "attributes": [],
+      "cover_photo_id": 54422430,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/cb19f9a229601ff7fe09d9200e70971c/c6a2b7033be78723c8f6bd7d3e9211e1.JPG",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/cb19f9a229601ff7fe09d9200e70971c/c6a2b7033be78723c8f6bd7d3e9211e1.JPG"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50422"
+    },
+    {
       "id": "CAIL-A-50340",
       "name": "Pam",
       "species": "Cat",
@@ -1005,33 +1023,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/3ca49ccdafdf11527b7ae9e41bb26920/aedbed21a8e8ec37ce8638201a213f96.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50407"
-    },
-    {
-      "id": "CAIL-A-50404",
-      "name": "Gizmo",
-      "species": "Dog",
-      "sex": "Male",
-      "age_group": "Adult",
-      "shelter_breed": "Mixed Breed (Small)",
-      "shelter_secondary_breed": "Mix",
-      "color": "White",
-      "location": "Room 24 - Medium Dog Room",
-      "attributes": [
-        "Crate Trained",
-        "Potty Trained"
-      ],
-      "cover_photo_id": 53955473,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/6439b82b02a270725e506f1ab5168838/5552dffe33c6d39fdcfe5297ae2d4b25.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/6439b82b02a270725e506f1ab5168838/5552dffe33c6d39fdcfe5297ae2d4b25.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8b6047589a49178bd21d69ab42e6b2f7/2dfc3a94da97a65bbc291cbbd241e5bd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/0c0a608f8146caa72819aa095643c198/43551f477e749a5a2461a3788790c286.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/62601a99c3508dfccb9eb50ce1ea2d82/f27075548e6307b05df40906449248c0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7128c23f50222217e79317f8d6f134a6/df59fb88ca45491bc5c2c6034d64b79e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a13033a29fb3cac3042a2a632caf41c7/8bc58a91e31b7bdf3313ccd0fe85d79d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1bf832e9e31aae09662cf405e9c0267e/669a431683dfbf1928777b643c0849ee.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50404"
     },
     {
       "id": "CAIL-A-50406",
