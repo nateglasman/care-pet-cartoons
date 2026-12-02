@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796091805,
-  "count": 44,
+  "synced_at": 1796179800,
+  "count": 43,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -612,24 +612,6 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50349"
     },
     {
-      "id": "CAIL-A-50422",
-      "name": "Olivia",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Medium Hair",
-      "shelter_secondary_breed": null,
-      "color": "White",
-      "location": "Cat Catio",
-      "attributes": [],
-      "cover_photo_id": 54422430,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/cb19f9a229601ff7fe09d9200e70971c/c6a2b7033be78723c8f6bd7d3e9211e1.JPG",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/cb19f9a229601ff7fe09d9200e70971c/c6a2b7033be78723c8f6bd7d3e9211e1.JPG"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50422"
-    },
-    {
       "id": "CAIL-A-50340",
       "name": "Pam",
       "species": "Cat",
@@ -941,7 +923,7 @@
       "shelter_breed": "Terrier, Yorkshire, Yorkie",
       "shelter_secondary_breed": "Mix",
       "color": "Brown",
-      "location": "Room 24 - Medium Dog Room",
+      "location": "Foster Home",
       "attributes": [],
       "cover_photo_id": 53960895,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/504c5a6ea8a19caf74e0afa550712e02/56ae907169ed88c4a2f0ba2b6af21bcb.jpg",
@@ -1019,8 +1001,7 @@
         "https://new-s3.shelterluv.com/profile-pictures/f39c24917c94d0ee2a407393131f9a77/114ee57cb99f905b2b5f9e689a4efa14.png",
         "https://new-s3.shelterluv.com/profile-pictures/76140b5667097480e9dd4c8a633a99fc/a2ae8336f9d5c16aef51a8325f4f8fe6.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/a0106916d025f46c1ee77e715dc25a6d/d389da23f3d7b03f861b26325ff0ccb6.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/53d8e04e83981a2615da6dc33c5b352d/35a958f8ba0c79667239288d172151c2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3ca49ccdafdf11527b7ae9e41bb26920/aedbed21a8e8ec37ce8638201a213f96.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/53d8e04e83981a2615da6dc33c5b352d/35a958f8ba0c79667239288d172151c2.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50407"
     },
