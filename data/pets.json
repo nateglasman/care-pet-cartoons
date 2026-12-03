@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796179800,
-  "count": 43,
+  "synced_at": 1796283478,
+  "count": 41,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -57,31 +57,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/707e1cb05dcfefa486e6d2587d8ea2be/e3fd3073fc22314289ec63c5a2fc4c41.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50377"
-    },
-    {
-      "id": "CAIL-A-50412",
-      "name": "Buddy (2026)",
-      "species": "Cat",
-      "sex": "Male",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Grey",
-      "location": "Cat Catio",
-      "attributes": [
-        "Good with Kids",
-        "Likes to Sit Nearby",
-        "Likes to climb",
-        "Likes to Play"
-      ],
-      "cover_photo_id": 53908678,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/349496ee42f2d025d32320bd933c1b71/25115b1ed67fd38a45ea83d2cb2b6b21.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/349496ee42f2d025d32320bd933c1b71/25115b1ed67fd38a45ea83d2cb2b6b21.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/48f4aac1a9a43cc25930584ae333dd13/81b0d73fb3dd964aac7a961b6491e2db.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6a666a4f578891efff839a4a51ed9978/29bc7b03d8c6ada8a1a4c3bb2957d584.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50412"
     },
     {
       "id": "CAIL-A-5107",
@@ -1049,8 +1024,6 @@
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a39dc0e07bb515474cc8da3d1c27661c/83c780ea1eddf6102b60c772e506d7d4.jpg",
       "photo_urls": [
         "https://new-s3.shelterluv.com/profile-pictures/a39dc0e07bb515474cc8da3d1c27661c/83c780ea1eddf6102b60c772e506d7d4.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/df75a2f96a8c141533bd75563da55fb7/b7dcf7bb43a812a1d9461c3f587ada4e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/50f8d1c65585805104fb9d5b101431e5/108d1790e654889c4af6d1d2d5c00556.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/37f37777ed9432a152277f875bf4b320/e3e845163c663dea6c6fecd854f71d95.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/2d6489b50f6528cebeb31e811f6532a4/a66fdd5a811b20c40cff01a95598a74b.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/1f2450f21dd3b57be5d607259791816f/0833ac17f8f9ef3a6c751e4f7de783dd.png",
@@ -1206,43 +1179,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/4348c59861cf9530d00041c72ee487be/0f2481eadcb9dc064cc85feb8a4834dd.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-5131"
-    },
-    {
-      "id": "CAIL-A-50356",
-      "name": "Tiki",
-      "species": "Dog",
-      "sex": "Female",
-      "age_group": "Adult",
-      "shelter_breed": "Mixed Breed (Medium)",
-      "shelter_secondary_breed": null,
-      "color": "Beige",
-      "location": "Main Dog Kennel",
-      "attributes": [
-        "Completed Basic Obedience",
-        "Crate Trained",
-        "Good with Dogs",
-        "Good with Kids",
-        "Housetrained",
-        "Potty Trained",
-        "Suitable for an Apartment"
-      ],
-      "cover_photo_id": 53955430,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/495d5ee231955f60ac396267883d52cd/3c7950995d4ff403f772378439543f8a.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/495d5ee231955f60ac396267883d52cd/3c7950995d4ff403f772378439543f8a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/96c0faaacb12bd861f0916b88c7bf41b/944cd32089046c3a2856c84cbb81b4dd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/89037d698117abf55995a03636c07258/1e185e3dcbba31b2f9b3c0779a1fc1ca.png",
-        "https://new-s3.shelterluv.com/profile-pictures/11caca45ae769318e6dba72806686cc7/95f7952ea8a8007b8ccc1cdeac9f6ab3.png",
-        "https://new-s3.shelterluv.com/profile-pictures/5288cf322eb9378cca1afee9d54cfe2e/d65c0529ad078e8a757d2325fe68c6d2.png",
-        "https://new-s3.shelterluv.com/profile-pictures/13a5160cdff48cb2469569e7a9cf5de6/ac23aa030b4d71ebe5c352ac4c76f1ab.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b71d6f621288082276c1004162e47156/4b947ee5ce77d70fe49b55a0e64246d0.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/05762e6f648b955506748f90ddda7f45/5619f862f1cbba0864d917eca12038ea.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9f832f36f4e5e3090fd9ab1af8e87c6d/82c4209b8dbcc3bd45ee5580c94636e1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c1c68e523991e8df652a5fb8d86bb43e/de6d145b07b1a48181cba34d7fe3a594.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8ac270db61a0739f4962957d58187650/aeaf97ed211f145af9fcfa505d4bc478.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/16fe88c4f9ba9ac923f92804d67672bf/9de54ec221409f72c9c634782c7f8f1d.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50356"
     },
     {
       "id": "CAIL-A-50367",
