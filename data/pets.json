@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796371171,
-  "count": 41,
+  "synced_at": 1796417770,
+  "count": 43,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -703,6 +703,40 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50343"
     },
     {
+      "id": "CAIL-A-50265",
+      "name": "Riley (c2026)",
+      "species": "Cat",
+      "sex": "Female",
+      "age_group": "Adult Cat",
+      "shelter_breed": "Domestic Shorthair",
+      "shelter_secondary_breed": null,
+      "color": "White",
+      "location": "Foster Home",
+      "attributes": [
+        "Lap Cat",
+        "Likes to Play",
+        "No small children",
+        "Older respectful children",
+        "Can get feisty with the vet"
+      ],
+      "cover_photo_id": 43944470,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/0c1dd91ccd0a92c6a557ce92d7b34a2e/35f8dd5ae85ea1e122ad6e1958445d9f.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/0c1dd91ccd0a92c6a557ce92d7b34a2e/35f8dd5ae85ea1e122ad6e1958445d9f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e9d532608f8fc50e78bdc107b7815649/f48377fb5ccdf226b54360c801c70158.png",
+        "https://new-s3.shelterluv.com/profile-pictures/d3b5cc9d26d0f79b11b664dc3d070a04/d8a0ce3f49aabb33e5fbafde18e46940.png",
+        "https://new-s3.shelterluv.com/profile-pictures/3f1e4d7fe71294a9e805b51ed4364002/4c6968803b57a9235afdbba168965d83.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/4e40b0acd4bdfe78985b22e8f4c723f7/01c7fdded6e97461f8512d3123e1b44e.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/151cb90f521ea83a9ab57cbe23309691/cc9654308496e3a6ecfb676bd2d86a6a.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/e810098585e6cef80dd4e526f4928603/92adf6d5f6883e79897cca4353202cb6.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/6f2e0f59db602c76208c3b6faf2849e5/7dfaadba2a6d641d1b213674c5e7bc1e.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/dae520072ab3c1e0f5930d69e44bd8ba/6734a72f9d185dca2ed14c103771a653.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/91c5729809870e0644527c3e4e13800e/0a6d2e75c25d8a0c2e4101a5936f2bcf.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/1dba752d7af0e8c14f36185299741ddf/ed62c57d603d5bc09bb1ff6aea7537fa.jpg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50265"
+    },
+    {
       "id": "CAIL-A-50344",
       "name": "Savannah",
       "species": "Cat",
@@ -722,6 +756,34 @@
         "https://new-s3.shelterluv.com/profile-pictures/e8b362d16a98abbf14103dea62d40f6a/fac5ba5b0ff452a945522be7364a3155.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50344"
+    },
+    {
+      "id": "CAIL-A-50418",
+      "name": "Stewie (k2026)",
+      "species": "Cat",
+      "sex": "Male",
+      "age_group": "Kitten",
+      "shelter_breed": "Domestic Shorthair",
+      "shelter_secondary_breed": null,
+      "color": "Brown",
+      "location": "Foster Home",
+      "attributes": [
+        "Good with Cats",
+        "Good with Kids",
+        "Likes to Play",
+        "Shy at First",
+        "Lap Cat",
+        "Loves Brushing"
+      ],
+      "cover_photo_id": 54627824,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/abdbd2d2d7d2ecd9e5e3cdce06e4ecea/76fd7f5a6d67e5151703322ac990f27d.jpg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/abdbd2d2d7d2ecd9e5e3cdce06e4ecea/76fd7f5a6d67e5151703322ac990f27d.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/943eb75ff96d71c86f8c209c7206d0c3/85d743734ebb8e63312c773a86f6d1a6.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/84795ccd32ecf44daa57b297c80074e0/3d8e52961cc01ccc500df5515e695bd4.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/1361269fb9ed33cf20454f29bcbe773d/6dc82524c04fe5332d5acf9b3cc1bb16.jpg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50418"
     },
     {
       "id": "CAIL-A-50387",
