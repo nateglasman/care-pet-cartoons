@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796417770,
-  "count": 43,
+  "synced_at": 1796457407,
+  "count": 45,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -737,6 +737,32 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50265"
     },
     {
+      "id": "CAIL-A-50421",
+      "name": "Roberta",
+      "species": "Cat",
+      "sex": "Female",
+      "age_group": "Adult Cat",
+      "shelter_breed": "Domestic Shorthair",
+      "shelter_secondary_breed": null,
+      "color": "Black",
+      "location": "Cat Catio",
+      "attributes": [
+        "Lap Cat",
+        "Likes to Sit Nearby",
+        "Not Good with Cats"
+      ],
+      "cover_photo_id": 54672598,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ebff6f49af4b0a732ddddcde44adfafe/9a4c94088ccf3b573e73ec153c065155.jpg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/ebff6f49af4b0a732ddddcde44adfafe/9a4c94088ccf3b573e73ec153c065155.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/a7fb0658bb40dc9873acb7e323ddf007/493e1ee62dbb494532e09d12cc81b2c1.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/0d3f82b4ebe43320f07dcd45b93f13ec/cf1a2d62ebafaa0fe6705d4cb676d311.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/1e573c3cc2948ee9f7bd6a68f6cceaa9/d39f0ae86d83f179bafc17f34c84892a.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/57d872c2cf2d5a2b55c0abe2c232d634/fb448c15bbdb64f23a0c0e9159e105ac.jpg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50421"
+    },
+    {
       "id": "CAIL-A-50344",
       "name": "Savannah",
       "species": "Cat",
@@ -922,6 +948,25 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50376"
     },
     {
+      "id": "CAIL-A-50425",
+      "name": "Akira",
+      "species": "Dog",
+      "sex": "Female",
+      "age_group": "Adult",
+      "shelter_breed": "Mixed Breed (Medium)",
+      "shelter_secondary_breed": null,
+      "color": "Grey",
+      "location": "Foster Home",
+      "attributes": [],
+      "cover_photo_id": 54449629,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/9f9e76e8d852ad544df536cc13b8e92a/cdd56e19218965a73d146e6c673add6a.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/9f9e76e8d852ad544df536cc13b8e92a/cdd56e19218965a73d146e6c673add6a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/aa73e512adb9fa72cec9491bc12455cb/74403bd849f70a6418b49d9bbd8ed957.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50425"
+    },
+    {
       "id": "CAIL-A-4801",
       "name": "Arty",
       "species": "Dog",
@@ -960,7 +1005,7 @@
       "shelter_breed": "Terrier, Yorkshire, Yorkie",
       "shelter_secondary_breed": "Mix",
       "color": "Brown",
-      "location": "Foster Home",
+      "location": "Main Dog Kennel",
       "attributes": [],
       "cover_photo_id": 53960895,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/504c5a6ea8a19caf74e0afa550712e02/56ae907169ed88c4a2f0ba2b6af21bcb.jpg",
@@ -1025,7 +1070,7 @@
       "shelter_breed": "Mixed Breed (Medium)",
       "shelter_secondary_breed": null,
       "color": "Brown",
-      "location": "Main Dog Kennel",
+      "location": "Foster Home",
       "attributes": [
         "Good with Cats",
         "Good with Dogs",
