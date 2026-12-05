@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796457407,
-  "count": 45,
+  "synced_at": 1796503028,
+  "count": 44,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -167,13 +167,19 @@
         "No small children",
         "Shy at First"
       ],
-      "cover_photo_id": 51403356,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/cc4bb73f71d47f92ea1391b977c80593/a2abc7c63d3bc7abcf7d3f3ec03b463d.png",
+      "cover_photo_id": 54745989,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/f3b109ffa58e9c36402c269db610ca4c/cb5c0fb1b76633c02e02fe918a6f2a39.png",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/cc4bb73f71d47f92ea1391b977c80593/a2abc7c63d3bc7abcf7d3f3ec03b463d.png",
+        "https://new-s3.shelterluv.com/profile-pictures/f3b109ffa58e9c36402c269db610ca4c/cb5c0fb1b76633c02e02fe918a6f2a39.png",
         "https://new-s3.shelterluv.com/profile-pictures/836636b11884f00282bb1e5e866a1e84/ec958ce8d343336601afe871d214ba12.png",
+        "https://new-s3.shelterluv.com/profile-pictures/59501d27c491679bb289e426b09b6ac9/37ab1c5d25cb88bf7cde812e7d61f77b.png",
         "https://new-s3.shelterluv.com/profile-pictures/345f91de02e81a057cd54e09bb11679b/98139e462ae66573e396c4705a10c015.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/29f720768768cf6b073571bb1e690a00/7a9b1267940385ea2b6d81932233f2ca.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/29f720768768cf6b073571bb1e690a00/7a9b1267940385ea2b6d81932233f2ca.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7c9bc6008e10674f23119aeba1020527/0eb88c945ac10723aaf43b991cb1984f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/efd697fb31795fe68c8226f332789a59/54d75ca721f7d56a248ae07ec590143d.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e38fb61abb6e8386debadd29f05ac9d5/44e491432e4c118b604ce8d139fcb199.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/65dce16a297f9070fd44055b9b5822a3/cbd6c60802a46aeaea8cfcc5de1c8266.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/10810c0cd24683645a3606eff0403eda/f61b93add245a8b99849c3bde59bb1fb.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50347"
     },
@@ -471,15 +477,18 @@
         "Likes to Play",
         "Loves Brushing"
       ],
-      "cover_photo_id": 51403720,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ed7faab05189eb4b8dbcb2577336c12c/2d43e7c24ff037cd63d92a81d8b96012.png",
+      "cover_photo_id": 54744665,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/1772de017b174bbfd5634fb6133338ea/49845766ef8080d059e4766fd694fe92.png",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/ed7faab05189eb4b8dbcb2577336c12c/2d43e7c24ff037cd63d92a81d8b96012.png",
+        "https://new-s3.shelterluv.com/profile-pictures/1772de017b174bbfd5634fb6133338ea/49845766ef8080d059e4766fd694fe92.png",
         "https://new-s3.shelterluv.com/profile-pictures/886b97aa5b3ac783b6db58e168400f6d/9b0d8273fa40d1f4704299a0bbf521d7.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/64df2df6bc099ecba3ccdbab7c7cc17c/32ecbcaf648c248a56365777b387304c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9388a39409f404431d9075feeaef226d/2589c990aa93f4d3f914fef6ea1884c4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/ffc5fd6d54dde037441027893b824c9c/fff38e154acc24cf38932832de8ddaf2.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/4f655d8f21b42409eaf7341cb74c6017/c696ca719416601f130cbcdf28fe0f28.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ad267e299dee8194f9f41d820c528869/c1ad89d7fd4f11467bf436b46d51b5bd.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/ad267e299dee8194f9f41d820c528869/c1ad89d7fd4f11467bf436b46d51b5bd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8de06ceb1f4189c401623e3d873bb37f/036746db25043bfc61491e668b4167e1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/27216afe3764b9edfcc335b74e73ba67/34c533616a904eada84793cbdb43bd08.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50348"
     },
@@ -523,16 +532,18 @@
         "Likes to Play",
         "Loves Brushing"
       ],
-      "cover_photo_id": 51927014,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/91fd1daa1aea28052fc5094ce564e32c/cffbca96e6b3b045fc8706e6985205ac.png",
+      "cover_photo_id": 54723594,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/655f30a97164c9aeafa55489e67a28bf/2af25d23f3deafb704356768f364aaa6.png",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/91fd1daa1aea28052fc5094ce564e32c/cffbca96e6b3b045fc8706e6985205ac.png",
+        "https://new-s3.shelterluv.com/profile-pictures/655f30a97164c9aeafa55489e67a28bf/2af25d23f3deafb704356768f364aaa6.png",
         "https://new-s3.shelterluv.com/profile-pictures/a3785ee462bb116d8a5c5ea493785947/8ada4b27a68bd80e92d7dd07bb76f79d.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/a33038cc2bc18db6dc1906b76d6aabb1/2702b09a42a519b83dd99a177e3c0bb3.JPEG",
         "https://new-s3.shelterluv.com/profile-pictures/ea442d62393df61b558fdd639ec0cdbd/71f97f5836c58bb964e86673bd524d7d.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/67ef2f281733b339c27a01598beff534/05d0916c6bb2d09693a64e0fd67e124c.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/6aef2c499dfaccdaac3b0fc75a7aefb3/1ce37664dd98c6804bd8c6a2336608b7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c9f6f3da344a6b21495730a55a7dcc0b/484261db198d352579c5c73f8d6f3d50.JPG"
+        "https://new-s3.shelterluv.com/profile-pictures/c9f6f3da344a6b21495730a55a7dcc0b/484261db198d352579c5c73f8d6f3d50.JPG",
+        "https://new-s3.shelterluv.com/profile-pictures/91fd1daa1aea28052fc5094ce564e32c/cffbca96e6b3b045fc8706e6985205ac.png",
+        "https://new-s3.shelterluv.com/profile-pictures/877ba4f0048eeedac42f53b5d31532dc/93007bf02bffae2bfc8aadf6764e56d0.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50341"
     },
@@ -604,10 +615,10 @@
         "Likes to Play",
         "Loves Brushing"
       ],
-      "cover_photo_id": 51927078,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/60f1c70d289e9691ccf95bca8d1099d3/238bfe48d4c11a15bf52696d090cdc76.png",
+      "cover_photo_id": 54724493,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/d0fd63c07d6dbb4ee9db0bd7018c8d03/ab487fc837a8dd37174363561023eaba.png",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/60f1c70d289e9691ccf95bca8d1099d3/238bfe48d4c11a15bf52696d090cdc76.png",
+        "https://new-s3.shelterluv.com/profile-pictures/d0fd63c07d6dbb4ee9db0bd7018c8d03/ab487fc837a8dd37174363561023eaba.png",
         "https://new-s3.shelterluv.com/profile-pictures/c878fe6b44ee5d6be5356caf3b850246/17565b42a2106f5876d2643d1a120a7d.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/52e66a46449b479b997e71f9355db048/5745b9b07fad394a30bd1a2db18a6742.JPEG",
         "https://new-s3.shelterluv.com/profile-pictures/b5709bb5b2e0973f5999cf36f3a0f9e7/c23b641a48b42c7902bd79833dc9e386.jpg",
@@ -615,7 +626,10 @@
         "https://new-s3.shelterluv.com/profile-pictures/ca8f0dba047b73785df040000a520a1c/c27a72efc86f6ade6ad8e5176b2861bd.JPG",
         "https://new-s3.shelterluv.com/profile-pictures/914c221caf851fb1fc6b788c858f139f/f0e948dfb8ba9916220b4aff02782d11.JPG",
         "https://new-s3.shelterluv.com/profile-pictures/4722bd847227f09a446ad8548ba971ec/2dc2d8e8a56d1494286b0fdad624d62a.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/0332e89d28400d56ceb5245772b9adc5/d46af52517b1bc5e0be94b694ea915b5.JPG"
+        "https://new-s3.shelterluv.com/profile-pictures/0332e89d28400d56ceb5245772b9adc5/d46af52517b1bc5e0be94b694ea915b5.JPG",
+        "https://new-s3.shelterluv.com/profile-pictures/7ca726b4c80c795fc28964cfdd08ec31/fdf367ff8f17272e8ea7031f27a72563.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/3ca9f19cec5db89ddbdc8be90fb111d7/e0a1d7c08596583e5aeeb8eb1d64a9f4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b86a7681f7c0e98c3081d7c8eff70a00/c08bd6579c73b4014ef29068f28e7a52.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50340"
     },
@@ -692,11 +706,12 @@
       "color": "Torbie",
       "location": "Cat Catio",
       "attributes": [],
-      "cover_photo_id": 51404530,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/2f08234012d7349eab2466f0dc2d5951/c782cd5d8dab5de22cd2ccd2fb115f65.jpg",
+      "cover_photo_id": 54747506,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/24b27fe09c476589072b892f32de0c15/a75206fbd9b3151531d86a457614cb82.jpg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/2f08234012d7349eab2466f0dc2d5951/c782cd5d8dab5de22cd2ccd2fb115f65.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/24b27fe09c476589072b892f32de0c15/a75206fbd9b3151531d86a457614cb82.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/c21e3da85c3ce5d4821750c0f5c57a65/4e5c2db6330ecd0acf16e01b5b11aa7b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/2f08234012d7349eab2466f0dc2d5951/c782cd5d8dab5de22cd2ccd2fb115f65.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/448f68603bb4c57001cc6e75d2ba4eef/849fb5c75f5d3ebe0d7231f3658c29d8.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/87a8e64178583494985f2ee92c653e21/b27fc3c25f3c9aa9e09094abc7fdb7bf.jpg"
       ],
@@ -997,28 +1012,6 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-4801"
     },
     {
-      "id": "CAIL-A-50403",
-      "name": "Bjorn",
-      "species": "Dog",
-      "sex": "Male",
-      "age_group": "Adult",
-      "shelter_breed": "Terrier, Yorkshire, Yorkie",
-      "shelter_secondary_breed": "Mix",
-      "color": "Brown",
-      "location": "Main Dog Kennel",
-      "attributes": [],
-      "cover_photo_id": 53960895,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/504c5a6ea8a19caf74e0afa550712e02/56ae907169ed88c4a2f0ba2b6af21bcb.jpg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/504c5a6ea8a19caf74e0afa550712e02/56ae907169ed88c4a2f0ba2b6af21bcb.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bb1edb241a0a87f74a88a5cc62ce9c51/ab3117d2359c91be67f97198157aa531.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/c185da7316d54f4c156dd0bd03212df1/c884d1129b262232e8d13fc239abd061.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/4207727647385676999f9326fcc92cd2/1396f610416b8c9cdba5070581efe30d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3658fd00e2f979471bb8f3b87ce54fd1/3fb1fc9f299412278baa5733faf69420.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50403"
-    },
-    {
       "id": "CAIL-A-50360",
       "name": "Bonchon",
       "species": "Dog",
@@ -1204,7 +1197,7 @@
       "shelter_breed": "Akita",
       "shelter_secondary_breed": null,
       "color": "White",
-      "location": "Room 24 - Medium Dog Room",
+      "location": "Main Dog Kennel",
       "attributes": [
         "Potty Trained"
       ],
@@ -1288,34 +1281,28 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-5131"
     },
     {
-      "id": "CAIL-A-50367",
-      "name": "Vera",
+      "id": "CAIL-A-50395",
+      "name": "Stu",
       "species": "Dog",
-      "sex": "Female",
-      "age_group": "Young",
-      "shelter_breed": "Mixed Breed (Large)",
-      "shelter_secondary_breed": null,
-      "color": "White",
+      "sex": "Male",
+      "age_group": "Senior",
+      "shelter_breed": "Terrier, Yorkshire, Yorkie",
+      "shelter_secondary_breed": "Mix",
+      "color": "Brown",
       "location": "Main Dog Kennel",
       "attributes": [
-        "Good with Dogs",
-        "Good with Kids",
-        "Crate Trained"
+        "Adult-Only Home Preferred",
+        "Housetrained",
+        "No small children",
+        "Suitable for an Apartment"
       ],
-      "cover_photo_id": 53960955,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/36bb97f452a1a2d8904713bca7601bbe/30290572a0881429b00915d7747044f8.jpg",
+      "cover_photo_id": 53960906,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/c4331b88cd4efacb8afa80fcd4a92d44/6883a827f59745eb42f568f23e54e54d.jpg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/36bb97f452a1a2d8904713bca7601bbe/30290572a0881429b00915d7747044f8.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/aa50c930e2763690ebd077ea82a169b0/b5c0c6d283fa36855dbc087967210005.png",
-        "https://new-s3.shelterluv.com/profile-pictures/466fc18cb6036dcfc30887d02fba4d51/e5828026042a785358000697ac0a6d97.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8d6e50355c2721a22254ff2b42a2f363/d431b7175afe6bbceb521dab155a1896.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b92e28eb4999ce7a5e0e50d2d9d76507/5e808b1ecb1f474945592bd0a666ba99.png",
-        "https://new-s3.shelterluv.com/profile-pictures/85cf14b3da62f43f8a30128b2253edde/dfe4666818806c8de315e957107d6979.png",
-        "https://new-s3.shelterluv.com/profile-pictures/bd8f0806c26c5738be64a3c5571ddb1b/9df584309d1f918275644a4963054080.png",
-        "https://new-s3.shelterluv.com/profile-pictures/546f4e3a25971de94f3a71e723f3cfe4/64b1aa411c1e3e493fc32de74d7e8c50.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0d8d02f74d20d46ae44476310fca0e29/5fe1288f08a7e43fe0ebbce84f4c8a97.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/c4331b88cd4efacb8afa80fcd4a92d44/6883a827f59745eb42f568f23e54e54d.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/c340445c1ad65742fa8544f74fba8e72/d0a48c273574728479c2ebe06c00993b.jpeg"
       ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50367"
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50395"
     }
   ]
 }
