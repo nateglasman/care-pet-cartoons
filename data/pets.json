@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796589495,
-  "count": 47,
+  "synced_at": 1796631940,
+  "count": 46,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -150,39 +150,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/67a45d9424aee63f8c881d65b4d67060/9a4a59a269b93d17feb90447a7fb2c0a.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50410"
-    },
-    {
-      "id": "CAIL-A-50276",
-      "name": "Eileen",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": "Siamese",
-      "color": "Lynx",
-      "location": "Foster Home",
-      "attributes": [
-        "Good with Cats",
-        "Likes to Play",
-        "Older respectful children",
-        "Not Good with Dogs"
-      ],
-      "cover_photo_id": 52114723,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/2d1925f33956510b36731bfe7adb9f76/aa563ee02185bace2275ecaecfb05571.jpg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/2d1925f33956510b36731bfe7adb9f76/aa563ee02185bace2275ecaecfb05571.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b0f24a5e83f5b0da651d95914f472d62/a7012524e76ab16d026e4424f9fac55a.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e925698f38f9f87b2b05f4c2f6fe7aef/d466da5e26960b4f98b321fcda7b8be7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/62aa3412e77169fbc87da2b3c37bc331/e3fcd2475803a2709ebb4fcd1fe09f63.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/fe00295ed7d91bc52cf693ab1af27bae/677a2b41bed2d3c34f4fff1f8b274295.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0f7a3a6843263c7a6f8918b4e9908791/cb54a4feae40d9ea2681381be6bd6b3c.png",
-        "https://new-s3.shelterluv.com/profile-pictures/ddb193b58fad45c02f1932ca8da890b7/37f1deefc03f81f8b01687e8187b584d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/1249870b9bac84dbf76734399b2e6a6b/d42fdaba8f6d6c747c72281dc5ca0d39.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/76598f071a573177b5770dc19240ed2f/a19cb81a7af205fe2861193f62c9befa.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/1d65872d1945b2090fc6fdb93b9a3f69/e6c1f0f31d0835cea8da315b990bb164.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/7d694845ec780c6400634306e37a3c82/c7deb7a3c7634f4d68d5f2e9dd86da03.png"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50276"
     },
     {
       "id": "CAIL-A-50347",
