@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796695943,
+  "synced_at": 1796755182,
   "count": 46,
   "pets": [
     {
@@ -567,7 +567,9 @@
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a1527fe8d4ad9fd02601f70d4ca28c0a/42500d509ec0e6f204313f45fc9ef2e7.png",
       "photo_urls": [
         "https://new-s3.shelterluv.com/profile-pictures/a1527fe8d4ad9fd02601f70d4ca28c0a/42500d509ec0e6f204313f45fc9ef2e7.png",
-        "https://new-s3.shelterluv.com/profile-pictures/e44c9446a1aa88cd7c7cd1e759b2b64f/5ce1027473308910acbc990dd192571b.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/e44c9446a1aa88cd7c7cd1e759b2b64f/5ce1027473308910acbc990dd192571b.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/8bb79561700aac53ccfc27a795f35b05/3d6e6b65f506ddc15e5bbe57bc3b2ea7.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/8f1f1b2391fc886995d1360df9bfd127/8f59314936da4e9de91a032b64888162.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50352"
     },
@@ -593,7 +595,9 @@
       "photo_urls": [
         "https://new-s3.shelterluv.com/profile-pictures/9c7ccd208a858d4ad0f29ec36aa852d1/e94c36f0f40100111df0e87ff7239023.png",
         "https://new-s3.shelterluv.com/profile-pictures/2fa849f65e4d1b23285642a1fdd61c85/c2e30692c3d30aaf12b278d49de6f7d1.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f155e0b4d7ec504b5a9586a3c393f363/e4784cc8d29a4b6a60cbb26c19f3fb02.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/f155e0b4d7ec504b5a9586a3c393f363/e4784cc8d29a4b6a60cbb26c19f3fb02.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/8a9ca3c23031384491c266573b3f3ad8/1de0cb5dbf6f91ab2abaa89861373fc3.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/c4fbe96d9253a02fed6a144b15a4e599/18d981b4b18bbda12b55d4537c657a76.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50349"
     },
