@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796816119,
-  "count": 46,
+  "synced_at": 1796872452,
+  "count": 50,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -981,12 +981,16 @@
         "Good with Kids",
         "Suitable for an Apartment"
       ],
-      "cover_photo_id": 54787612,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/87346a1cca98b15ae08d6f678fd61408/ecec29f23d9dd782f4bf1fe145bb9b00.jpeg",
+      "cover_photo_id": 54989990,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/5106807b3a4d2cd3a390df3e6cea03a7/ebab2c3aa30876c23236c71fa46632d8.jpeg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/87346a1cca98b15ae08d6f678fd61408/ecec29f23d9dd782f4bf1fe145bb9b00.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5106807b3a4d2cd3a390df3e6cea03a7/ebab2c3aa30876c23236c71fa46632d8.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/aa73e512adb9fa72cec9491bc12455cb/74403bd849f70a6418b49d9bbd8ed957.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9f9e76e8d852ad544df536cc13b8e92a/cdd56e19218965a73d146e6c673add6a.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/9f9e76e8d852ad544df536cc13b8e92a/cdd56e19218965a73d146e6c673add6a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/87346a1cca98b15ae08d6f678fd61408/ecec29f23d9dd782f4bf1fe145bb9b00.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/461229ede7578779c1a7c4e402a58b02/7eb7afdcd507a5fc250efaf420164708.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e857b5011898a5fd1275d683808db538/67cffae3d55a2ca57991b52f036434e5.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e9a8eed4d73481c49bf06373b02516aa/c1cd1ffd91940c6a299ff013fd239201.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50425"
     },
@@ -1062,6 +1066,53 @@
         "https://new-s3.shelterluv.com/profile-pictures/c3c98b388e02b1de885b33457c468eae/5ffda688fb0a24c4ff3e1923e9d68950.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50360"
+    },
+    {
+      "id": "CAIL-A-50426",
+      "name": "Duchess",
+      "species": "Dog",
+      "sex": "Female",
+      "age_group": "Adult",
+      "shelter_breed": "Mixed Breed (Small)",
+      "shelter_secondary_breed": null,
+      "color": "Cream",
+      "location": "Main Dog Kennel",
+      "attributes": [
+        "Crate Trained",
+        "Potty Trained",
+        "Suitable for an Apartment"
+      ],
+      "cover_photo_id": 54842438,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/633f33eca4c00c012dad59a9eb87bbe2/7cdcfdb44ca60b7a1f09ca43b8e0927c.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/633f33eca4c00c012dad59a9eb87bbe2/7cdcfdb44ca60b7a1f09ca43b8e0927c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6242a8a505ce5e0ee4a48764fc9a5617/be511dcc54d23d069995fa736180af08.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50426"
+    },
+    {
+      "id": "CAIL-A-50419",
+      "name": "Finnick",
+      "species": "Dog",
+      "sex": "Male",
+      "age_group": "Adult",
+      "shelter_breed": "Mixed Breed (Large)",
+      "shelter_secondary_breed": null,
+      "color": "Black",
+      "location": "Room 24 - Medium Dog Room",
+      "attributes": [
+        "Children over 12 years old",
+        "Completed Basic Obedience",
+        "Potty Trained",
+        "Single Dog Home"
+      ],
+      "cover_photo_id": 54101199,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/dff8bf08a08906b74ae0ab7dd6691062/5d5d795d3c5ed550fd8207ffe2c7fff2.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/dff8bf08a08906b74ae0ab7dd6691062/5d5d795d3c5ed550fd8207ffe2c7fff2.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/21d3fc949fdcd44717cb8a8202556052/7e00115722f9df9f8611be68ad3ab12a.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50419"
     },
     {
       "id": "CAIL-A-50407",
@@ -1227,6 +1278,31 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50081"
     },
     {
+      "id": "CAIL-A-50427",
+      "name": "Kofi",
+      "species": "Dog",
+      "sex": "Male",
+      "age_group": "Young",
+      "shelter_breed": "Shepherd, Australian",
+      "shelter_secondary_breed": null,
+      "color": "Black",
+      "location": "Main Dog Kennel",
+      "attributes": [
+        "Completed Basic Obedience",
+        "Crate Trained",
+        "Housetrained",
+        "Potty Trained",
+        "Suitable for an Apartment"
+      ],
+      "cover_photo_id": 54882924,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/134e29e6d74296261fbf7c24cd467f8c/629f55b86ee603d2adb0f54d40b53765.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/134e29e6d74296261fbf7c24cd467f8c/629f55b86ee603d2adb0f54d40b53765.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8aec73f8f9eb6f12cd4ac5f4a57d5844/eeca214dbe052907e0de872a15443aaa.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50427"
+    },
+    {
       "id": "CAIL-A-50388",
       "name": "Kuzco",
       "species": "Dog",
@@ -1340,6 +1416,43 @@
         "https://new-s3.shelterluv.com/profile-pictures/c340445c1ad65742fa8544f74fba8e72/d0a48c273574728479c2ebe06c00993b.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50395"
+    },
+    {
+      "id": "CAIL-A-50356",
+      "name": "Tiki",
+      "species": "Dog",
+      "sex": "Female",
+      "age_group": "Adult",
+      "shelter_breed": "Mixed Breed (Medium)",
+      "shelter_secondary_breed": null,
+      "color": "Beige",
+      "location": "Foster Home",
+      "attributes": [
+        "Completed Basic Obedience",
+        "Crate Trained",
+        "Good with Dogs",
+        "Good with Kids",
+        "Housetrained",
+        "Potty Trained",
+        "Suitable for an Apartment"
+      ],
+      "cover_photo_id": 53955430,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/495d5ee231955f60ac396267883d52cd/3c7950995d4ff403f772378439543f8a.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/495d5ee231955f60ac396267883d52cd/3c7950995d4ff403f772378439543f8a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/96c0faaacb12bd861f0916b88c7bf41b/944cd32089046c3a2856c84cbb81b4dd.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/89037d698117abf55995a03636c07258/1e185e3dcbba31b2f9b3c0779a1fc1ca.png",
+        "https://new-s3.shelterluv.com/profile-pictures/11caca45ae769318e6dba72806686cc7/95f7952ea8a8007b8ccc1cdeac9f6ab3.png",
+        "https://new-s3.shelterluv.com/profile-pictures/5288cf322eb9378cca1afee9d54cfe2e/d65c0529ad078e8a757d2325fe68c6d2.png",
+        "https://new-s3.shelterluv.com/profile-pictures/13a5160cdff48cb2469569e7a9cf5de6/ac23aa030b4d71ebe5c352ac4c76f1ab.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/b71d6f621288082276c1004162e47156/4b947ee5ce77d70fe49b55a0e64246d0.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/05762e6f648b955506748f90ddda7f45/5619f862f1cbba0864d917eca12038ea.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/9f832f36f4e5e3090fd9ab1af8e87c6d/82c4209b8dbcc3bd45ee5580c94636e1.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c1c68e523991e8df652a5fb8d86bb43e/de6d145b07b1a48181cba34d7fe3a594.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/8ac270db61a0739f4962957d58187650/aeaf97ed211f145af9fcfa505d4bc478.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/16fe88c4f9ba9ac923f92804d67672bf/9de54ec221409f72c9c634782c7f8f1d.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50356"
     },
     {
       "id": "CAIL-A-50424",
