@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1796872452,
+  "synced_at": 1796943416,
   "count": 50,
   "pets": [
     {
@@ -979,7 +979,10 @@
       "attributes": [
         "Good with Dogs",
         "Good with Kids",
-        "Suitable for an Apartment"
+        "Suitable for an Apartment",
+        "Children over 7 years old",
+        "Crate Trained",
+        "Potty Trained"
       ],
       "cover_photo_id": 54989990,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/5106807b3a4d2cd3a390df3e6cea03a7/ebab2c3aa30876c23236c71fa46632d8.jpeg",
@@ -1080,7 +1083,9 @@
       "attributes": [
         "Crate Trained",
         "Potty Trained",
-        "Suitable for an Apartment"
+        "Suitable for an Apartment",
+        "Good with Dogs",
+        "Good with Cats"
       ],
       "cover_photo_id": 54842438,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/633f33eca4c00c012dad59a9eb87bbe2/7cdcfdb44ca60b7a1f09ca43b8e0927c.jpeg",
@@ -1292,13 +1297,17 @@
         "Crate Trained",
         "Housetrained",
         "Potty Trained",
-        "Suitable for an Apartment"
+        "Suitable for an Apartment",
+        "Good with Dogs",
+        "Good with Kids"
       ],
       "cover_photo_id": 54882924,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/134e29e6d74296261fbf7c24cd467f8c/629f55b86ee603d2adb0f54d40b53765.jpeg",
       "photo_urls": [
         "https://new-s3.shelterluv.com/profile-pictures/134e29e6d74296261fbf7c24cd467f8c/629f55b86ee603d2adb0f54d40b53765.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8aec73f8f9eb6f12cd4ac5f4a57d5844/eeca214dbe052907e0de872a15443aaa.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/8aec73f8f9eb6f12cd4ac5f4a57d5844/eeca214dbe052907e0de872a15443aaa.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/1468b675ffa6c978d62a0104ab2ba120/31c970c093a376be0e3af1a38e6d8aaa.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/46fb80f959318bb521fa1e4ce9b6da68/b1cd756cb79ccb4e82bb6889ac7fd3f7.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50427"
     },
