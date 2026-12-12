@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797002223,
-  "count": 50,
+  "synced_at": 1797068543,
+  "count": 52,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -121,6 +121,40 @@
         "https://new-s3.shelterluv.com/profile-pictures/f2f372f349353eae18c884d252ce0030/c434a53a978f204be14f57966b6a4d50.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50250"
+    },
+    {
+      "id": "CAIL-A-50401",
+      "name": "Daphnee",
+      "species": "Cat",
+      "sex": "Female",
+      "age_group": "Kitten",
+      "shelter_breed": "Domestic Shorthair",
+      "shelter_secondary_breed": null,
+      "color": "Brown",
+      "location": "Foster Home",
+      "attributes": [
+        "Bonded",
+        "Good with Cats",
+        "Likes to climb",
+        "Likes to Play",
+        "Older respectful children"
+      ],
+      "cover_photo_id": 55058455,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/6b275b0f84e883211e17eb18a85f65f4/2d7b139e225d8a1a9656737dad3df634.png",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/6b275b0f84e883211e17eb18a85f65f4/2d7b139e225d8a1a9656737dad3df634.png",
+        "https://new-s3.shelterluv.com/profile-pictures/3285e71c15c96fbd9e084c69c5c538b5/cd3c269ba9d65aad75ae1a22202e6ca9.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/6fc68dd8ea14427bafa649d06ef2ade3/59c70e5f7439726cd62fe08eb11c3430.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/a824bee74312aae51683cac3ae8baca2/31cc503ac98109811d1cea99d180531e.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/cf92de3555b9b26de9f29a3a976ed899/bf8316416d2ae3a4daa1f1089247f8cd.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/2bedc5d37101d0f585ddae753ef4966a/b7dafd252968f6b7cd4718f124c813e7.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/e616dffaa729bc675852b774ef32d77a/4ec7f10bdc1356c5cc5eae3bb6c8b530.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/57384a543f51de833a481286c5cb7910/0c263df97a8614ebddfe365370cfe526.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/ae5433a08c42cb80ec3ea5e43e22e77a/b572e4f440ed9f82fc8d9d599fd702c3.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/3013fa9bd77e0510fea8f9a4195a4edf/3c97ea73df750a58c3c78aca6aa27691.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/082fbdc88f0f635d3ada4e73ad706b84/36561147eca2dcc89dee6bd765c610dd.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50401"
     },
     {
       "id": "CAIL-A-50410",
@@ -546,6 +580,61 @@
         "https://new-s3.shelterluv.com/profile-pictures/877ba4f0048eeedac42f53b5d31532dc/93007bf02bffae2bfc8aadf6764e56d0.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50341"
+    },
+    {
+      "id": "CAIL-A-50400",
+      "name": "Niles",
+      "species": "Cat",
+      "sex": "Male",
+      "age_group": "Kitten",
+      "shelter_breed": "Domestic Shorthair",
+      "shelter_secondary_breed": null,
+      "color": "Black",
+      "location": "Foster Home",
+      "attributes": [
+        "Bonded",
+        "Good with Cats",
+        "Likes to climb",
+        "Likes to Play",
+        "Older respectful children"
+      ],
+      "cover_photo_id": 55058740,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ba56fd839840f6afca6133295a22b0cd/b08c91195e702e44b7323bca6519fc06.png",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/ba56fd839840f6afca6133295a22b0cd/b08c91195e702e44b7323bca6519fc06.png",
+        "https://new-s3.shelterluv.com/profile-pictures/234c7263584890f96c34d2dfed2e97c5/b48a5c5f899c405536a9cd5e84750549.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/d7ba5656903aafcb3e213bed192425ed/87a8513022ef0225f12397ac7fd803a9.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/9e10ffb233d405923c9a5ea935e8bf92/2712d80bc6a2119d8b6825a76dfdb044.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/d08172a507ea7b3e1a12f0d744c1a1b6/73f8a132376a61a8949dbb269f030951.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/f8a0fa049f5c25fe31236521f2a26ad7/8ee0860418e93f53bf46c4bf4a215ca8.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/811cccd544df6234cb7e10479a90d13a/3564193d0abb6559c92f34b537f0a67c.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/f73e6918fc844c3113a79ba98cb83bc3/c793c5fb6fa52cd992f174b4f852340b.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/c38571a6fdac3d67c1b6083b6dd2becf/e53a7a756414ed13d77e71183086374a.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/f29c682754850670a66d4ed7c7556be3/fb8337ee0a1d28e3cded0060ca131271.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50400"
+    },
+    {
+      "id": "CAIL-A-50430",
+      "name": "Norie",
+      "species": "Cat",
+      "sex": "Female",
+      "age_group": "Adult Cat",
+      "shelter_breed": "Domestic Longhair",
+      "shelter_secondary_breed": null,
+      "color": "Black",
+      "location": "Foster Home",
+      "attributes": [
+        "Good with Cats"
+      ],
+      "cover_photo_id": 55031397,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/04392cf133ba28af289be650913df060/8fa8c5a609a6a773d1ff60440874d693.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/04392cf133ba28af289be650913df060/8fa8c5a609a6a773d1ff60440874d693.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ec382475253ef11f258722d803d5c55f/5501b98dfbbcc9f90f2c7b064f9f8d6e.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f8453b5188136a3644dad07ab8b8457c/ef3633858f298474cbbdf9b45e108470.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50430"
     },
     {
       "id": "CAIL-A-50352",
@@ -1157,7 +1246,6 @@
       "location": "Main Dog Kennel",
       "attributes": [
         "Crate Trained",
-        "Good with Cats",
         "Good with Dogs",
         "Good with Kids"
       ],
@@ -1281,35 +1369,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/37ae27ca5bfe1f069bfe39f901581620/90b5f3608c40595a273326ddb3281068.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50081"
-    },
-    {
-      "id": "CAIL-A-50427",
-      "name": "Kofi",
-      "species": "Dog",
-      "sex": "Male",
-      "age_group": "Young",
-      "shelter_breed": "Shepherd, Australian",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Main Dog Kennel",
-      "attributes": [
-        "Completed Basic Obedience",
-        "Crate Trained",
-        "Housetrained",
-        "Potty Trained",
-        "Suitable for an Apartment",
-        "Good with Dogs",
-        "Good with Kids"
-      ],
-      "cover_photo_id": 54882924,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/134e29e6d74296261fbf7c24cd467f8c/629f55b86ee603d2adb0f54d40b53765.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/134e29e6d74296261fbf7c24cd467f8c/629f55b86ee603d2adb0f54d40b53765.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8aec73f8f9eb6f12cd4ac5f4a57d5844/eeca214dbe052907e0de872a15443aaa.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1468b675ffa6c978d62a0104ab2ba120/31c970c093a376be0e3af1a38e6d8aaa.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/46fb80f959318bb521fa1e4ce9b6da68/b1cd756cb79ccb4e82bb6889ac7fd3f7.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50427"
     },
     {
       "id": "CAIL-A-50388",
