@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797198563,
+  "synced_at": 1797258085,
   "count": 45,
   "pets": [
     {
@@ -412,7 +412,8 @@
       "photo_urls": [
         "https://new-s3.shelterluv.com/profile-pictures/272d1d442a83fa50b99a130c4c9a159d/0a8428395edef1babae21d4de01e20d5.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/63f67e17ca391b82ae27ac49e7b58de8/3927c398af5fbabe028a96b654fbbf29.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a9c3e294256924e34f71809417556704/19b77351dc6a6c607d189d507be03cdf.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/a9c3e294256924e34f71809417556704/19b77351dc6a6c607d189d507be03cdf.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f8bbaa9e458badf46fd439d28b57ec6c/fe2d2b3aa931f7c488b140ed8b5b4a29.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50414"
     },
@@ -808,15 +809,19 @@
         "Likes to Sit Nearby",
         "Not Good with Cats"
       ],
-      "cover_photo_id": 55219838,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/7f954dbbf45899e26badaa938d15e4ac/dba58a1ece8c077542d964cbdb741ee6.jpeg",
+      "cover_photo_id": 55290879,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a9935da10366ae44a95327f05e7fe5b0/98906675a38793a32ba61b2617486366.jpeg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/7f954dbbf45899e26badaa938d15e4ac/dba58a1ece8c077542d964cbdb741ee6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/a9935da10366ae44a95327f05e7fe5b0/98906675a38793a32ba61b2617486366.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/a7fb0658bb40dc9873acb7e323ddf007/493e1ee62dbb494532e09d12cc81b2c1.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/0d3f82b4ebe43320f07dcd45b93f13ec/cf1a2d62ebafaa0fe6705d4cb676d311.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/ebff6f49af4b0a732ddddcde44adfafe/9a4c94088ccf3b573e73ec153c065155.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/1e573c3cc2948ee9f7bd6a68f6cceaa9/d39f0ae86d83f179bafc17f34c84892a.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/57d872c2cf2d5a2b55c0abe2c232d634/fb448c15bbdb64f23a0c0e9159e105ac.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/57d872c2cf2d5a2b55c0abe2c232d634/fb448c15bbdb64f23a0c0e9159e105ac.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/7f954dbbf45899e26badaa938d15e4ac/dba58a1ece8c077542d964cbdb741ee6.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/77f0267ca1abe7309b329ee98741bdce/fcf408214baeac06f02c2e24e282d21a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e7b51fe7fd8102ad80d83a7048ae2f71/5eedd26e1a7ad1cc8f4eccda143d3168.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/b177b6821cd9f867227ba088d33e02c2/c287f31337f0031d64399860a0e1e828.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50421"
     },
