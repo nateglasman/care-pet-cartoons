@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797343339,
-  "count": 42,
+  "synced_at": 1797410389,
+  "count": 43,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -638,6 +638,29 @@
         "https://new-s3.shelterluv.com/profile-pictures/c4fbe96d9253a02fed6a144b15a4e599/18d981b4b18bbda12b55d4537c657a76.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50349"
+    },
+    {
+      "id": "CAIL-A-50422",
+      "name": "Olivia",
+      "species": "Cat",
+      "sex": "Female",
+      "age_group": "Adult Cat",
+      "shelter_breed": "Domestic Medium Hair",
+      "shelter_secondary_breed": null,
+      "color": "White",
+      "location": "Cat Catio",
+      "attributes": [],
+      "cover_photo_id": 54771184,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/794ef59770178787e8d9b25377823279/dba39332d46f580c7693dcca47b75e46.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/794ef59770178787e8d9b25377823279/dba39332d46f580c7693dcca47b75e46.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/cb19f9a229601ff7fe09d9200e70971c/c6a2b7033be78723c8f6bd7d3e9211e1.JPG",
+        "https://new-s3.shelterluv.com/profile-pictures/a4674c2b6bea7ffb2cdc5feffc6e3041/a2341651066f1f5a999187197c4c3b3a.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/e555f2d9f546016baaf9c5ee525a1487/ef12861794c632bdbe7f0c2a6a3a3dbb.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/ac0d49f20bbc4758619e45447540de32/892cca360f637c6a343469da37c07d9c.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/48db35714f58ff0d36dd4c42b8e576cd/422fb2cb448911ace62a645432c1e288.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50422"
     },
     {
       "id": "CAIL-A-50340",
