@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797410389,
+  "synced_at": 1797455408,
   "count": 43,
   "pets": [
     {
@@ -847,11 +847,11 @@
       "location": "Foster Home",
       "attributes": [
         "Good with Cats",
-        "Good with Kids",
         "Likes to Play",
         "Shy at First",
         "Lap Cat",
-        "Loves Brushing"
+        "Loves Brushing",
+        "Older respectful children"
       ],
       "cover_photo_id": 54627824,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/abdbd2d2d7d2ecd9e5e3cdce06e4ecea/76fd7f5a6d67e5151703322ac990f27d.jpg",
@@ -859,7 +859,8 @@
         "https://new-s3.shelterluv.com/profile-pictures/abdbd2d2d7d2ecd9e5e3cdce06e4ecea/76fd7f5a6d67e5151703322ac990f27d.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/943eb75ff96d71c86f8c209c7206d0c3/85d743734ebb8e63312c773a86f6d1a6.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/84795ccd32ecf44daa57b297c80074e0/3d8e52961cc01ccc500df5515e695bd4.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/1361269fb9ed33cf20454f29bcbe773d/6dc82524c04fe5332d5acf9b3cc1bb16.jpg"
+        "https://new-s3.shelterluv.com/profile-pictures/1361269fb9ed33cf20454f29bcbe773d/6dc82524c04fe5332d5acf9b3cc1bb16.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/dac4d6bb42ab5567d8aaf2d0002836ec/0b45bba4480864df330430ffb1dc3de7.png"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50418"
     },
