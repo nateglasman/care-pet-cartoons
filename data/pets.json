@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797513511,
-  "count": 43,
+  "synced_at": 1797545470,
+  "count": 42,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -943,37 +943,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/55ae5d9b036817b885b1232eebce8ab3/404db70eec031cfa5e026cfe66ba2462.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50204"
-    },
-    {
-      "id": "CAIL-A-50284",
-      "name": "Valentino",
-      "species": "Cat",
-      "sex": "Male",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Cat Catio",
-      "attributes": [
-        "Good with Kids",
-        "Likes to Play",
-        "Not Good with Cats",
-        "Likes to climb",
-        "Busy/Nosy"
-      ],
-      "cover_photo_id": 46410567,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/c39aaaf75b7af3d041c2886f13741cd3/3f4ac592abd2e7ad72ac08ef6c14a450.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/c39aaaf75b7af3d041c2886f13741cd3/3f4ac592abd2e7ad72ac08ef6c14a450.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/50a6ae6fca990587f72cdd4bf9b0d20b/1b76f73bea4f2807218a9f6d253ec822.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5d461fb88c419338fb3f7e32000da3f3/f84dd86e0bf7cc4966aac3acb62d3cdb.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d2a0638b915b7de952139fce4f0daf55/ef4f2e673f62a9d6ece6a291539d84e3.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7928b91072536271797095086489e802/10f44e5f4490497b1935e144f5ddd742.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/88128ddb178b6c9caabaa8993e9ed92b/1da145f331eed3c8a6346c1f90abb3ec.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f973f75ed38703cdb4598d1fe4ba2f97/dfc70718656cc1157f719339b206c959.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/0c0495659c9637bfa08643c8e7af2995/7823692b1f1b1624a350c81f6ecb6aa0.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50284"
     },
     {
       "id": "CAIL-A-50425",
