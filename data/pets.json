@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797769761,
+  "synced_at": 1797802940,
   "count": 42,
   "pets": [
     {
@@ -801,8 +801,7 @@
       "location": "Cat Catio",
       "attributes": [
         "Lap Cat",
-        "Likes to Sit Nearby",
-        "Not Good with Cats"
+        "Likes to Sit Nearby"
       ],
       "cover_photo_id": 55290879,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a9935da10366ae44a95327f05e7fe5b0/98906675a38793a32ba61b2617486366.jpeg",
