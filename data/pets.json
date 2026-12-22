@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1797867510,
-  "count": 42,
+  "synced_at": 1797900228,
+  "count": 41,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -503,39 +503,6 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50317"
     },
     {
-      "id": "CAIL-A-50341",
-      "name": "Michael (k2026)",
-      "species": "Cat",
-      "sex": "Male",
-      "age_group": "Kitten",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Foster Home",
-      "attributes": [
-        "Bonded",
-        "Good with Cats",
-        "Good with Kids",
-        "Lap Cat",
-        "Likes to Play",
-        "Loves Brushing"
-      ],
-      "cover_photo_id": 54723594,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/655f30a97164c9aeafa55489e67a28bf/2af25d23f3deafb704356768f364aaa6.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/655f30a97164c9aeafa55489e67a28bf/2af25d23f3deafb704356768f364aaa6.png",
-        "https://new-s3.shelterluv.com/profile-pictures/a3785ee462bb116d8a5c5ea493785947/8ada4b27a68bd80e92d7dd07bb76f79d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/a33038cc2bc18db6dc1906b76d6aabb1/2702b09a42a519b83dd99a177e3c0bb3.JPEG",
-        "https://new-s3.shelterluv.com/profile-pictures/ea442d62393df61b558fdd639ec0cdbd/71f97f5836c58bb964e86673bd524d7d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/67ef2f281733b339c27a01598beff534/05d0916c6bb2d09693a64e0fd67e124c.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/6aef2c499dfaccdaac3b0fc75a7aefb3/1ce37664dd98c6804bd8c6a2336608b7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c9f6f3da344a6b21495730a55a7dcc0b/484261db198d352579c5c73f8d6f3d50.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/91fd1daa1aea28052fc5094ce564e32c/cffbca96e6b3b045fc8706e6985205ac.png",
-        "https://new-s3.shelterluv.com/profile-pictures/877ba4f0048eeedac42f53b5d31532dc/93007bf02bffae2bfc8aadf6764e56d0.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50341"
-    },
-    {
       "id": "CAIL-A-50400",
       "name": "Niles",
       "species": "Cat",
@@ -667,42 +634,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/464e26ffdcb01b8ab08248f787d49cbf/e71a3257aa6b0c1d2e72ceeb592e829d.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50422"
-    },
-    {
-      "id": "CAIL-A-50340",
-      "name": "Pam",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Kitten",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Foster Home",
-      "attributes": [
-        "Bonded",
-        "Good with Cats",
-        "Good with Kids",
-        "Lap Cat",
-        "Likes to Play",
-        "Loves Brushing"
-      ],
-      "cover_photo_id": 54724493,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/d0fd63c07d6dbb4ee9db0bd7018c8d03/ab487fc837a8dd37174363561023eaba.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/d0fd63c07d6dbb4ee9db0bd7018c8d03/ab487fc837a8dd37174363561023eaba.png",
-        "https://new-s3.shelterluv.com/profile-pictures/c878fe6b44ee5d6be5356caf3b850246/17565b42a2106f5876d2643d1a120a7d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/52e66a46449b479b997e71f9355db048/5745b9b07fad394a30bd1a2db18a6742.JPEG",
-        "https://new-s3.shelterluv.com/profile-pictures/b5709bb5b2e0973f5999cf36f3a0f9e7/c23b641a48b42c7902bd79833dc9e386.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/3ec9861649f57528c39bf2477b9ae74c/dfcb18cc76417ad708938c1cc4b5a0c4.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/ca8f0dba047b73785df040000a520a1c/c27a72efc86f6ade6ad8e5176b2861bd.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/914c221caf851fb1fc6b788c858f139f/f0e948dfb8ba9916220b4aff02782d11.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/4722bd847227f09a446ad8548ba971ec/2dc2d8e8a56d1494286b0fdad624d62a.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/0332e89d28400d56ceb5245772b9adc5/d46af52517b1bc5e0be94b694ea915b5.JPG",
-        "https://new-s3.shelterluv.com/profile-pictures/7ca726b4c80c795fc28964cfdd08ec31/fdf367ff8f17272e8ea7031f27a72563.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/3ca9f19cec5db89ddbdc8be90fb111d7/e0a1d7c08596583e5aeeb8eb1d64a9f4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b86a7681f7c0e98c3081d7c8eff70a00/c08bd6579c73b4014ef29068f28e7a52.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50340"
     },
     {
       "id": "CAIL-A-50411",
@@ -1039,6 +970,31 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50419"
     },
     {
+      "id": "CAIL-A-50406",
+      "name": "Grace",
+      "species": "Dog",
+      "sex": "Female",
+      "age_group": "Young",
+      "shelter_breed": "Mixed Breed (Medium)",
+      "shelter_secondary_breed": null,
+      "color": "White",
+      "location": "Main Dog Kennel",
+      "attributes": [
+        "Crate Trained",
+        "Good with Dogs",
+        "Good with Kids"
+      ],
+      "cover_photo_id": 53955554,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/fbf1d354eac5b5b7b068f60060da6c5e/a78e6a5d7de0cfc22879b36febde6a4f.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/fbf1d354eac5b5b7b068f60060da6c5e/a78e6a5d7de0cfc22879b36febde6a4f.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/5e73b2670b604b047ef6a935c6009540/bc961d1990e4dda04cbb0a9b6a9a98a2.png",
+        "https://new-s3.shelterluv.com/profile-pictures/4558de50a9f392b4e62715d275664bfa/81fbb23941e8037962e35785db177d39.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/d8acbb7160dcb5240a8db32731c6f7e4/0ed727aee4cc7a80f79266885b0d6910.jpg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50406"
+    },
+    {
       "id": "CAIL-A-50385",
       "name": "Jack",
       "species": "Dog",
@@ -1126,7 +1082,7 @@
       "species": "Dog",
       "sex": "Male",
       "age_group": "Adult",
-      "shelter_breed": "Akita",
+      "shelter_breed": "Mixed Breed (Large)",
       "shelter_secondary_breed": null,
       "color": "White",
       "location": "Main Dog Kennel",
