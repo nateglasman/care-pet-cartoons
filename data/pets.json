@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798092982,
-  "count": 39,
+  "synced_at": 1798121220,
+  "count": 38,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -959,7 +959,7 @@
       "shelter_breed": "Mixed Breed (Medium)",
       "shelter_secondary_breed": null,
       "color": "White",
-      "location": "Main Dog Kennel",
+      "location": "Foster Home",
       "attributes": [
         "Crate Trained",
         "Good with Dogs",
@@ -1148,29 +1148,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/4348c59861cf9530d00041c72ee487be/0f2481eadcb9dc064cc85feb8a4834dd.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-5131"
-    },
-    {
-      "id": "CAIL-A-50395",
-      "name": "Stu",
-      "species": "Dog",
-      "sex": "Male",
-      "age_group": "Senior",
-      "shelter_breed": "Terrier, Yorkshire, Yorkie",
-      "shelter_secondary_breed": "Mix",
-      "color": "Brown",
-      "location": "Main Dog Kennel",
-      "attributes": [
-        "Adult-Only Home Preferred",
-        "Housetrained",
-        "Suitable for an Apartment"
-      ],
-      "cover_photo_id": 53960906,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/c4331b88cd4efacb8afa80fcd4a92d44/6883a827f59745eb42f568f23e54e54d.jpg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/c4331b88cd4efacb8afa80fcd4a92d44/6883a827f59745eb42f568f23e54e54d.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c340445c1ad65742fa8544f74fba8e72/d0a48c273574728479c2ebe06c00993b.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50395"
     }
   ]
 }
