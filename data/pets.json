@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798121220,
+  "synced_at": 1798153292,
   "count": 38,
   "pets": [
     {
@@ -935,16 +935,17 @@
       "shelter_breed": "Mixed Breed (Large)",
       "shelter_secondary_breed": null,
       "color": "Black",
-      "location": "Room 24 - Medium Dog Room",
+      "location": "Room 23 ",
       "attributes": [
         "Children over 12 years old",
         "Completed Basic Obedience",
         "Potty Trained",
         "Single Dog Home"
       ],
-      "cover_photo_id": 54101199,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/dff8bf08a08906b74ae0ab7dd6691062/5d5d795d3c5ed550fd8207ffe2c7fff2.jpeg",
+      "cover_photo_id": 55947033,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ad73770cbe3dcba65e1470b968cb660e/6f1187bd46356dc15630d6d777392096.jpeg",
       "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/ad73770cbe3dcba65e1470b968cb660e/6f1187bd46356dc15630d6d777392096.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/dff8bf08a08906b74ae0ab7dd6691062/5d5d795d3c5ed550fd8207ffe2c7fff2.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/21d3fc949fdcd44717cb8a8202556052/7e00115722f9df9f8611be68ad3ab12a.jpeg"
       ],
@@ -1125,7 +1126,7 @@
       "shelter_breed": "Terrier",
       "shelter_secondary_breed": null,
       "color": "Apricot",
-      "location": "Main Dog Kennel",
+      "location": "Foster Home",
       "attributes": [
         "Adult-Only Home Preferred",
         "Fenced Yard preferred",
