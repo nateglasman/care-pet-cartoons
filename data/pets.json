@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798291115,
-  "count": 38,
+  "synced_at": 1798322258,
+  "count": 32,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -130,36 +130,6 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50401"
     },
     {
-      "id": "CAIL-A-50410",
-      "name": "Dottie",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Senior Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Cat Catio",
-      "attributes": [
-        "Bonded",
-        "Lap Cat",
-        "Likes to Sit Nearby",
-        "Loves Brushing",
-        "Shy at First"
-      ],
-      "cover_photo_id": 53623048,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/419cd9ee47c7176baf8eecd0e212a940/4394f34d50aafd0fd896c756e9b36219.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/419cd9ee47c7176baf8eecd0e212a940/4394f34d50aafd0fd896c756e9b36219.png",
-        "https://new-s3.shelterluv.com/profile-pictures/0e3073a37ab08d3ff6d9c671f1bfa1c2/30e27f1d4220c51e20442d907fd97c03.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/da4ffc2a865952b6230d30b02dce3597/8beab4475f6e9756f6d8e5cbb6d195fd.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f172612aa011256463189732c2821593/be1fc05d55f61f478fd2b2b2e6f5c5f6.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/454e8171d140b8a33966b66cb825b54e/535958a8e14610e0280c32819d2467a2.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/67a45d9424aee63f8c881d65b4d67060/9a4a59a269b93d17feb90447a7fb2c0a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7ef79481cad661ab6c977e636890c7ff/b8458c4426ba31f65326b52c79f2ae94.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50410"
-    },
-    {
       "id": "CAIL-A-50347",
       "name": "Ethel",
       "species": "Cat",
@@ -190,36 +160,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/10810c0cd24683645a3606eff0403eda/f61b93add245a8b99849c3bde59bb1fb.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50347"
-    },
-    {
-      "id": "CAIL-A-4662",
-      "name": "Gabriel",
-      "species": "Cat",
-      "sex": "Male",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Brown",
-      "location": "Cat Catio",
-      "attributes": [
-        "Not Good with Cats",
-        "Adult-Only Home Preferred",
-        "Special Dietary needs",
-        "Likes to Play",
-        "Talkative"
-      ],
-      "cover_photo_id": 52790404,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a762e8bcc90ccdda0f15c2c6d9d5bfbc/d12e5f7fe302e8fe810f5ac8de271d92.jpg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/a762e8bcc90ccdda0f15c2c6d9d5bfbc/d12e5f7fe302e8fe810f5ac8de271d92.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b077a05fc56c62993340ff58a91350c1/edd463e37e0b4dba7624afec11c0224d.png",
-        "https://new-s3.shelterluv.com/profile-pictures/03aa5b2201085f3d15eb0ee106b81fa9/6d6b4b0e4d15c53154cedef76c6f6269.png",
-        "https://new-s3.shelterluv.com/profile-pictures/65122912e3025c87aa2bebcefd3e4823/0314ddce26aae0639895648b384831a6.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/bca562abdc21c28c8ef0256c9f4a2d87/fcd7beecba1f2fe10595e705b6435434.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/82905f226732857b40246cad7993ecf1/826e2385651ea7869f07589492f64aec.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/7018d82f93eaff6e09c709dd5d340052/ec57c8022b459b8363c173cad4afde03.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-4662"
     },
     {
       "id": "CAIL-A-5100",
@@ -581,91 +521,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/f8453b5188136a3644dad07ab8b8457c/ef3633858f298474cbbdf9b45e108470.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50430"
-    },
-    {
-      "id": "CAIL-A-50352",
-      "name": "Obie",
-      "species": "Cat",
-      "sex": "Male",
-      "age_group": "Kitten",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Brown",
-      "location": "Foster Home",
-      "attributes": [
-        "Bonded",
-        "Good with Kids",
-        "Likes to Play",
-        "Good with Cats"
-      ],
-      "cover_photo_id": 50344672,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a1527fe8d4ad9fd02601f70d4ca28c0a/42500d509ec0e6f204313f45fc9ef2e7.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/a1527fe8d4ad9fd02601f70d4ca28c0a/42500d509ec0e6f204313f45fc9ef2e7.png",
-        "https://new-s3.shelterluv.com/profile-pictures/e44c9446a1aa88cd7c7cd1e759b2b64f/5ce1027473308910acbc990dd192571b.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8bb79561700aac53ccfc27a795f35b05/3d6e6b65f506ddc15e5bbe57bc3b2ea7.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8f1f1b2391fc886995d1360df9bfd127/8f59314936da4e9de91a032b64888162.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8fba7b146851159ab7676503994013fc/bddec308c978735e185aa2f3fe2ed742.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50352"
-    },
-    {
-      "id": "CAIL-A-50349",
-      "name": "Olga (k2026)",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Kitten",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Brown",
-      "location": "Foster Home",
-      "attributes": [
-        "Bonded",
-        "Good with Cats",
-        "Good with Kids",
-        "Likes to Play",
-        "Shy at First"
-      ],
-      "cover_photo_id": 55884738,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/3923c02fb40d6295ed1c6de14cf07a08/f8437770b576645eb051a64ee97554c6.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/3923c02fb40d6295ed1c6de14cf07a08/f8437770b576645eb051a64ee97554c6.png",
-        "https://new-s3.shelterluv.com/profile-pictures/e454800ab46857c3f198f3c12b7c609b/58ac2d8877cfe954ce381915f56683bb.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/2fa849f65e4d1b23285642a1fdd61c85/c2e30692c3d30aaf12b278d49de6f7d1.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f155e0b4d7ec504b5a9586a3c393f363/e4784cc8d29a4b6a60cbb26c19f3fb02.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/8a9ca3c23031384491c266573b3f3ad8/1de0cb5dbf6f91ab2abaa89861373fc3.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/c4fbe96d9253a02fed6a144b15a4e599/18d981b4b18bbda12b55d4537c657a76.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/d63cbbc30cab9dc9b6d834fbac718aec/8b9c58a3734759d9e3a9870a26e39f06.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50349"
-    },
-    {
-      "id": "CAIL-A-50411",
-      "name": "Payton",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Senior Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Cat Catio",
-      "attributes": [
-        "Bonded",
-        "Likes to Sit Nearby",
-        "Shy at First",
-        "Lap Cat",
-        "Loves Brushing"
-      ],
-      "cover_photo_id": 53623124,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/bec78277d3091a67029a0dba4eda1aa7/6a0799d8350764d9427ed62c783b37fa.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/bec78277d3091a67029a0dba4eda1aa7/6a0799d8350764d9427ed62c783b37fa.png",
-        "https://new-s3.shelterluv.com/profile-pictures/6020e9aee40d47a8163dc9436fe9956b/ec5e1f73636b0917e52af2fc24f4fbcd.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/f2818a4dda59080f24856415bfc741d4/61faa9b7281426b9ccff34e495ac0e1f.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/e9f1239198fec81f1d2f03d4e28db4bb/c22d365796a1cc98a64474b15572d746.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5ee96ef32be13c82aad942e9c1fb5576/4e48371f388c463081277450145e5914.jpg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50411"
     },
     {
       "id": "CAIL-A-50265",
@@ -1116,39 +971,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/3df31d0b820514df8b5d732ba2d4fbf4/d8a8bdbd9cc7a9e90cb13c398cb8196f.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50345"
-    },
-    {
-      "id": "CAIL-A-5131",
-      "name": "Roger",
-      "species": "Dog",
-      "sex": "Male",
-      "age_group": "Adult",
-      "shelter_breed": "Terrier",
-      "shelter_secondary_breed": null,
-      "color": "Apricot",
-      "location": "Foster Home",
-      "attributes": [
-        "Adult-Only Home Preferred",
-        "Fenced Yard preferred",
-        "Housetrained"
-      ],
-      "cover_photo_id": 53462346,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/0fcae746b63e98397ea7b7fdf6a9a8e6/2c1f6b72a0be885dd286180948da01f7.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/0fcae746b63e98397ea7b7fdf6a9a8e6/2c1f6b72a0be885dd286180948da01f7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/542f0b70d6b85a0271eb6fc23a7826fa/97030ea431c1b252455d9175995aa376.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7eff5a1f0d517e4fb00ea2001d488410/698c1d22e53aa50246633db5fe649403.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/5e343e7f5f757437aa15fb2fffc86b71/811ba23bd75916d08a018e9eac6093ce.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/a8817933f80a0c8ebf5ec9ac595c164b/e1373e77abc7ceb61376c469d3598cfe.jpg",
-        "https://new-s3.shelterluv.com/profile-pictures/b9c2dd39eab942deede4e5dea227a94f/fa9f0bf64c650bad60e1bb02e162b80e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/b1038cecc979f0d6540b5d9870adc4bb/da629baaf628807cd8ae6b4fb22e10e8.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/1e24102f9d40b677b1cd673f70c5f4af/77c6f7c7fc0357c1ba631d475a74cda5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ababb870ffb300250e28afb9aa35f001/4e4b1e8dd5feaa60f1d0a2f811c14e74.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/df2633c99eed1bd3f58bc7d1966e617b/35ab798e1b6a134bdf2a71968c531d54.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8a9f04eccf94519b81616446538a7383/f2be95bf8fdcab15ba688ac20020594e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4348c59861cf9530d00041c72ee487be/0f2481eadcb9dc064cc85feb8a4834dd.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-5131"
     }
   ]
 }
