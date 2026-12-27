@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798378143,
+  "synced_at": 1798410217,
   "count": 30,
   "pets": [
     {
@@ -244,7 +244,8 @@
         "Likes to Play",
         "Likes to Sit Nearby",
         "Likes to Set Boundaries",
-        "Not Good with Cats"
+        "Not Good with Cats",
+        "Prefers Not to be Picked Up"
       ],
       "cover_photo_id": 55821538,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/0ae18de3878bc986b6de9fc14b357643/29008e33a0e037581052f1c3f9aef218.png",
@@ -504,7 +505,8 @@
       "location": "Cat Catio",
       "attributes": [
         "Lap Cat",
-        "Likes to Sit Nearby"
+        "Likes to Sit Nearby",
+        "Busy/Nosy"
       ],
       "cover_photo_id": 55290879,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/a9935da10366ae44a95327f05e7fe5b0/98906675a38793a32ba61b2617486366.jpeg",
