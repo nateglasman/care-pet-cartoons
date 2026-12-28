@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798440565,
+  "synced_at": 1798497347,
   "count": 30,
   "pets": [
     {
@@ -732,8 +732,7 @@
       "attributes": [
         "Children over 12 years old",
         "Completed Basic Obedience",
-        "Potty Trained",
-        "Single Dog Home"
+        "Potty Trained"
       ],
       "cover_photo_id": 55947033,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ad73770cbe3dcba65e1470b968cb660e/6f1187bd46356dc15630d6d777392096.jpeg",
