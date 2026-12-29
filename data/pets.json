@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798528646,
+  "synced_at": 1798574612,
   "count": 31,
   "pets": [
     {
@@ -93,38 +93,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/082fbdc88f0f635d3ada4e73ad706b84/36561147eca2dcc89dee6bd765c610dd.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50401"
-    },
-    {
-      "id": "CAIL-A-50347",
-      "name": "Ethel",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Tortoise",
-      "location": "Foster Home",
-      "attributes": [
-        "Bonded",
-        "Likes to Play",
-        "No small children",
-        "Shy at First"
-      ],
-      "cover_photo_id": 54745989,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/f3b109ffa58e9c36402c269db610ca4c/cb5c0fb1b76633c02e02fe918a6f2a39.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/f3b109ffa58e9c36402c269db610ca4c/cb5c0fb1b76633c02e02fe918a6f2a39.png",
-        "https://new-s3.shelterluv.com/profile-pictures/836636b11884f00282bb1e5e866a1e84/ec958ce8d343336601afe871d214ba12.png",
-        "https://new-s3.shelterluv.com/profile-pictures/59501d27c491679bb289e426b09b6ac9/37ab1c5d25cb88bf7cde812e7d61f77b.png",
-        "https://new-s3.shelterluv.com/profile-pictures/345f91de02e81a057cd54e09bb11679b/98139e462ae66573e396c4705a10c015.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/29f720768768cf6b073571bb1e690a00/7a9b1267940385ea2b6d81932233f2ca.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7c9bc6008e10674f23119aeba1020527/0eb88c945ac10723aaf43b991cb1984f.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/efd697fb31795fe68c8226f332789a59/54d75ca721f7d56a248ae07ec590143d.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e38fb61abb6e8386debadd29f05ac9d5/44e491432e4c118b604ce8d139fcb199.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/65dce16a297f9070fd44055b9b5822a3/cbd6c60802a46aeaea8cfcc5de1c8266.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/10810c0cd24683645a3606eff0403eda/f61b93add245a8b99849c3bde59bb1fb.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50347"
     },
     {
       "id": "CAIL-A-5100",
@@ -382,37 +350,6 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50251"
     },
     {
-      "id": "CAIL-A-50348",
-      "name": "Lucy (k2026)",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Shorthair",
-      "shelter_secondary_breed": null,
-      "color": "Brown",
-      "location": "Foster Home",
-      "attributes": [
-        "Bonded",
-        "Lap Cat",
-        "Likes to Play",
-        "Loves Brushing"
-      ],
-      "cover_photo_id": 54744665,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/1772de017b174bbfd5634fb6133338ea/49845766ef8080d059e4766fd694fe92.png",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/1772de017b174bbfd5634fb6133338ea/49845766ef8080d059e4766fd694fe92.png",
-        "https://new-s3.shelterluv.com/profile-pictures/886b97aa5b3ac783b6db58e168400f6d/9b0d8273fa40d1f4704299a0bbf521d7.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/64df2df6bc099ecba3ccdbab7c7cc17c/32ecbcaf648c248a56365777b387304c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9388a39409f404431d9075feeaef226d/2589c990aa93f4d3f914fef6ea1884c4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ffc5fd6d54dde037441027893b824c9c/fff38e154acc24cf38932832de8ddaf2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/4f655d8f21b42409eaf7341cb74c6017/c696ca719416601f130cbcdf28fe0f28.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ad267e299dee8194f9f41d820c528869/c1ad89d7fd4f11467bf436b46d51b5bd.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/8de06ceb1f4189c401623e3d873bb37f/036746db25043bfc61491e668b4167e1.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/27216afe3764b9edfcc335b74e73ba67/34c533616a904eada84793cbdb43bd08.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50348"
-    },
-    {
       "id": "CAIL-A-50317",
       "name": "Maria (aka Ahjumma)",
       "species": "Cat",
@@ -466,28 +403,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/f29c682754850670a66d4ed7c7556be3/fb8337ee0a1d28e3cded0060ca131271.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50400"
-    },
-    {
-      "id": "CAIL-A-50430",
-      "name": "Noire",
-      "species": "Cat",
-      "sex": "Female",
-      "age_group": "Adult Cat",
-      "shelter_breed": "Domestic Longhair",
-      "shelter_secondary_breed": null,
-      "color": "Black",
-      "location": "Foster Home",
-      "attributes": [
-        "Good with Cats"
-      ],
-      "cover_photo_id": 55031397,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/04392cf133ba28af289be650913df060/8fa8c5a609a6a773d1ff60440874d693.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/04392cf133ba28af289be650913df060/8fa8c5a609a6a773d1ff60440874d693.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/ec382475253ef11f258722d803d5c55f/5501b98dfbbcc9f90f2c7b064f9f8d6e.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f8453b5188136a3644dad07ab8b8457c/ef3633858f298474cbbdf9b45e108470.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50430"
     },
     {
       "id": "CAIL-A-50265",
@@ -750,6 +665,26 @@
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-4801"
     },
     {
+      "id": "CAIL-A-50440",
+      "name": "Brew",
+      "species": "Dog",
+      "sex": "Male",
+      "age_group": "Young",
+      "shelter_breed": "Mixed Breed (Medium)",
+      "shelter_secondary_breed": null,
+      "color": "Tan",
+      "location": "Main Dog Kennel",
+      "attributes": [],
+      "cover_photo_id": 55819099,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/6b6cd557b56ab282cb772c4ef6ecd7cc/e1dcad2d3ccbe9e6762d70d8e3cd4417.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/6b6cd557b56ab282cb772c4ef6ecd7cc/e1dcad2d3ccbe9e6762d70d8e3cd4417.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/788bff620aeb71cd69dc114c439012be/54bd543c9873f7263fa27d191fa1a123.png",
+        "https://new-s3.shelterluv.com/profile-pictures/e1ca4c7a0dffabb3f6c4d3d9d04facd0/71c0d80cd667c256fa35a6ae7d7ff363.jpeg"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50440"
+    },
+    {
       "id": "CAIL-A-50419",
       "name": "Finnick",
       "species": "Dog",
@@ -938,6 +873,44 @@
         "https://new-s3.shelterluv.com/profile-pictures/3df31d0b820514df8b5d732ba2d4fbf4/d8a8bdbd9cc7a9e90cb13c398cb8196f.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50345"
+    },
+    {
+      "id": "CAIL-A-50438",
+      "name": "Pearl",
+      "species": "Dog",
+      "sex": "Female",
+      "age_group": "Adult",
+      "shelter_breed": "Mixed Breed (Small)",
+      "shelter_secondary_breed": null,
+      "color": "Black",
+      "location": "Foster Home",
+      "attributes": [],
+      "cover_photo_id": 55418546,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ed10d30db2a4d6e63e69818ab89b4cac/435eea9f811a920bb84e38313c1f563b.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/ed10d30db2a4d6e63e69818ab89b4cac/435eea9f811a920bb84e38313c1f563b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/98438ae1813d6607b370bd2439b624c2/f4795c00fd1f952e0c4430a47ecb7601.png"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50438"
+    },
+    {
+      "id": "CAIL-A-50439",
+      "name": "Simea",
+      "species": "Dog",
+      "sex": "Female",
+      "age_group": "Adult",
+      "shelter_breed": "Mixed Breed (Large)",
+      "shelter_secondary_breed": null,
+      "color": "White",
+      "location": "Main Dog Kennel",
+      "attributes": [],
+      "cover_photo_id": 55818962,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/9d581b61ef3009caf609acf5e0704d9d/cf07a2a2db2283cecf607301ef5494c4.jpeg",
+      "photo_urls": [
+        "https://new-s3.shelterluv.com/profile-pictures/9d581b61ef3009caf609acf5e0704d9d/cf07a2a2db2283cecf607301ef5494c4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/7ea24d20492668dd38b74e467ff9119e/e835334d632d2854c4d69f80c386d887.png"
+      ],
+      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50439"
     }
   ]
 }
