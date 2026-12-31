@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798699035,
-  "count": 31,
+  "synced_at": 1798746968,
+  "count": 30,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -146,8 +146,7 @@
       "color": "White",
       "location": "Foster Home",
       "attributes": [
-        "Special Dietary needs",
-        "Good with Cats"
+        "Special Dietary needs"
       ],
       "cover_photo_id": 42524183,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/e32384bc17dc2bbf150f4d33a358646d/36768fa53f3c1c3df6df4c999bb8a75f.png",
@@ -249,7 +248,8 @@
       "color": "Black",
       "location": "Cat Catio",
       "attributes": [
-        "Likes to Play"
+        "Likes to Play",
+        "Busy/Nosy"
       ],
       "cover_photo_id": 52863293,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/9378a69ab1929bc6fccc911d11391a3e/087e06500b236aaba5edd0e24b31d61a.jpeg",
@@ -892,25 +892,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/98438ae1813d6607b370bd2439b624c2/f4795c00fd1f952e0c4430a47ecb7601.png"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50438"
-    },
-    {
-      "id": "CAIL-A-50439",
-      "name": "Simea",
-      "species": "Dog",
-      "sex": "Female",
-      "age_group": "Adult",
-      "shelter_breed": "Mixed Breed (Large)",
-      "shelter_secondary_breed": null,
-      "color": "White",
-      "location": "Main Dog Kennel",
-      "attributes": [],
-      "cover_photo_id": 55818962,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/9d581b61ef3009caf609acf5e0704d9d/cf07a2a2db2283cecf607301ef5494c4.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/9d581b61ef3009caf609acf5e0704d9d/cf07a2a2db2283cecf607301ef5494c4.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/7ea24d20492668dd38b74e467ff9119e/e835334d632d2854c4d69f80c386d887.png"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50439"
     }
   ]
 }
