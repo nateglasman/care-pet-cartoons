@@ -1,6 +1,6 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798746968,
+  "synced_at": 1798787124,
   "count": 30,
   "pets": [
     {
@@ -650,17 +650,17 @@
         "Adult-Only Home Preferred",
         "Single Dog Home"
       ],
-      "cover_photo_id": 28671627,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/8b449917d61601135b056f7b7bcfa03f/472422b52246a7b9e7035583a1b127be.jpg",
+      "cover_photo_id": 40023504,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/d0cec111a97f79e42dfa02e8d887b9a2/6cc148bc2774ca15211682fa2019593f.jpeg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/8b449917d61601135b056f7b7bcfa03f/472422b52246a7b9e7035583a1b127be.jpg",
+        "https://new-s3.shelterluv.com/profile-pictures/d0cec111a97f79e42dfa02e8d887b9a2/6cc148bc2774ca15211682fa2019593f.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/cd0c08d09178174323e0e54301f991b9/20250311164538.png",
         "https://new-s3.shelterluv.com/profile-pictures/5b87086c60638ec9f658cea2a6a0ac2f/ad94f9c4cbfe4361746bf9e054f7dcd4.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/8b449917d61601135b056f7b7bcfa03f/472422b52246a7b9e7035583a1b127be.jpg",
         "https://new-s3.shelterluv.com/profile-pictures/f891952011f2392c27773ecefcdbf5c0/e09aff1d37b2f43c80630cf0aadd98f3.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/b41de4c4f56bd14462c5e5df092723c6/4f50562d06334deb8f90f3cf4524b1b6.png",
         "https://new-s3.shelterluv.com/profile-pictures/ffee8e71a11ca4aa906515d5e971fa8a/8c6b36ddd3f595b005ea160a05172f75.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e2698c8a46b8b6ae57843da6f6bb341f/b235d0059fc6bf03b1e35666f03c9608.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/d0cec111a97f79e42dfa02e8d887b9a2/6cc148bc2774ca15211682fa2019593f.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/e2698c8a46b8b6ae57843da6f6bb341f/b235d0059fc6bf03b1e35666f03c9608.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-4801"
     },
@@ -693,18 +693,17 @@
       "shelter_breed": "Mixed Breed (Large)",
       "shelter_secondary_breed": null,
       "color": "Black",
-      "location": "Room 23 ",
+      "location": "Room 24 - Medium Dog Room",
       "attributes": [
-        "Children over 12 years old",
         "Completed Basic Obedience",
         "Potty Trained"
       ],
-      "cover_photo_id": 55947033,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/ad73770cbe3dcba65e1470b968cb660e/6f1187bd46356dc15630d6d777392096.jpeg",
+      "cover_photo_id": 54101207,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/21d3fc949fdcd44717cb8a8202556052/7e00115722f9df9f8611be68ad3ab12a.jpeg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/ad73770cbe3dcba65e1470b968cb660e/6f1187bd46356dc15630d6d777392096.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/21d3fc949fdcd44717cb8a8202556052/7e00115722f9df9f8611be68ad3ab12a.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/dff8bf08a08906b74ae0ab7dd6691062/5d5d795d3c5ed550fd8207ffe2c7fff2.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/21d3fc949fdcd44717cb8a8202556052/7e00115722f9df9f8611be68ad3ab12a.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/ad73770cbe3dcba65e1470b968cb660e/6f1187bd46356dc15630d6d777392096.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50419"
     },
@@ -860,16 +859,16 @@
         "Potty Trained",
         "Single Dog Home"
       ],
-      "cover_photo_id": 53519445,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/38cc0587691aba52661692e08a0521bb/3ec2a1ae7149710b2b5630358454213b.jpeg",
+      "cover_photo_id": 53185565,
+      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/f7f064c721aa998ab98e1f107073666e/a627bfd4a51928dad6782ea1dad9d6d4.jpeg",
       "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/38cc0587691aba52661692e08a0521bb/3ec2a1ae7149710b2b5630358454213b.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/f7f064c721aa998ab98e1f107073666e/a627bfd4a51928dad6782ea1dad9d6d4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/5ba2b84443e7cac39bfdb0b3f9f0295e/dd45ad5ad12d3596606cd7ae85048c70.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/835d11f9ddc628d4e1d851844c11c97e/cf3cc7ab0a5de46b5f9be8c482718de9.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/3bd7aecfbeb8815ab9529cb831911b8d/eb67e8171c033f5d88a74fbacdb098b1.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/68a4b2c9485a03cb0bb0879563137854/fab05ed1e00cc55183ca82d0310dbd0c.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/f7f064c721aa998ab98e1f107073666e/a627bfd4a51928dad6782ea1dad9d6d4.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/08888d5d348debeca40c8dc25d7a3fa5/2815c93e62951f453fcb321c65062a43.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/38cc0587691aba52661692e08a0521bb/3ec2a1ae7149710b2b5630358454213b.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/3df31d0b820514df8b5d732ba2d4fbf4/d8a8bdbd9cc7a9e90cb13c398cb8196f.jpeg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50345"
