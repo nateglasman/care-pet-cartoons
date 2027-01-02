@@ -1,7 +1,7 @@
 {
   "source": "https://new.shelterluv.com/api/v3/available-animals/3204",
-  "synced_at": 1798833411,
-  "count": 30,
+  "synced_at": 1798871804,
+  "count": 29,
   "pets": [
     {
       "id": "CAIL-A-50246",
@@ -56,7 +56,8 @@
       "photo_urls": [
         "https://new-s3.shelterluv.com/profile-pictures/349496ee42f2d025d32320bd933c1b71/25115b1ed67fd38a45ea83d2cb2b6b21.jpeg",
         "https://new-s3.shelterluv.com/profile-pictures/48f4aac1a9a43cc25930584ae333dd13/81b0d73fb3dd964aac7a961b6491e2db.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/6a666a4f578891efff839a4a51ed9978/29bc7b03d8c6ada8a1a4c3bb2957d584.jpeg"
+        "https://new-s3.shelterluv.com/profile-pictures/6a666a4f578891efff839a4a51ed9978/29bc7b03d8c6ada8a1a4c3bb2957d584.jpeg",
+        "https://new-s3.shelterluv.com/profile-pictures/c9071ab6f6740541e1c25786f648f7b0/da42752d5744ceec16215e580b87823d.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50412"
     },
@@ -558,7 +559,10 @@
       "location": "Foster Home",
       "attributes": [
         "Likes to Play",
-        "Shy at First"
+        "Shy at First",
+        "Dislikes Loud Noises and Sudden Movements",
+        "No small children",
+        "Prefers Not to be Picked Up"
       ],
       "cover_photo_id": 55822339,
       "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/856e4180b72661135bb8b8326479bd15/946765345e344887e0f6318d89cd6f55.png",
@@ -602,37 +606,6 @@
         "https://new-s3.shelterluv.com/profile-pictures/55ae5d9b036817b885b1232eebce8ab3/404db70eec031cfa5e026cfe66ba2462.jpg"
       ],
       "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50204"
-    },
-    {
-      "id": "CAIL-A-50425",
-      "name": "Akira",
-      "species": "Dog",
-      "sex": "Female",
-      "age_group": "Adult",
-      "shelter_breed": "Mixed Breed (Medium)",
-      "shelter_secondary_breed": null,
-      "color": "Grey",
-      "location": "Foster Home",
-      "attributes": [
-        "Good with Dogs",
-        "Good with Kids",
-        "Suitable for an Apartment",
-        "Children over 7 years old",
-        "Crate Trained",
-        "Potty Trained"
-      ],
-      "cover_photo_id": 54989990,
-      "cover_photo_url": "https://new-s3.shelterluv.com/profile-pictures/5106807b3a4d2cd3a390df3e6cea03a7/ebab2c3aa30876c23236c71fa46632d8.jpeg",
-      "photo_urls": [
-        "https://new-s3.shelterluv.com/profile-pictures/5106807b3a4d2cd3a390df3e6cea03a7/ebab2c3aa30876c23236c71fa46632d8.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/aa73e512adb9fa72cec9491bc12455cb/74403bd849f70a6418b49d9bbd8ed957.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/9f9e76e8d852ad544df536cc13b8e92a/cdd56e19218965a73d146e6c673add6a.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/87346a1cca98b15ae08d6f678fd61408/ecec29f23d9dd782f4bf1fe145bb9b00.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/461229ede7578779c1a7c4e402a58b02/7eb7afdcd507a5fc250efaf420164708.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e857b5011898a5fd1275d683808db538/67cffae3d55a2ca57991b52f036434e5.jpeg",
-        "https://new-s3.shelterluv.com/profile-pictures/e9a8eed4d73481c49bf06373b02516aa/c1cd1ffd91940c6a299ff013fd239201.jpeg"
-      ],
-      "public_url": "https://new.shelterluv.com/embed/animal/CAIL-A-50425"
     },
     {
       "id": "CAIL-A-4801",
